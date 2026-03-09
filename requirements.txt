@@ -1,0 +1,15 @@
+numpy==2.4.2
+pandas==2.3.3
+scipy==1.17.1
+plotly==6.6.0
+ipykernel==7.2.0
+matplotlib==3.10.8
+seaborn==0.13.2
+kaleido==1.2.0
+scikit-learn==1.8.0
+xgboost==3.2.0
+shap==0.51.0
+tensorflow==2.21.0
+jupyter==1.1.1
+drawdata==0.5.0
+psapy==0.5

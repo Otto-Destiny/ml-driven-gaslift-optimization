@@ -1,0 +1,25 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/system artifacts
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary folders created during local extraction/debug runs
+.tmp/
+
+# Local synthetic datasets (not committed)
+datasets/*.csv
+
+# Duplicate root-level file (canonical copy lives in datasets/)
+Well_1_data.csv
